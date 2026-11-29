@@ -42,7 +42,11 @@ export const Stack: React.FC = () => {
     },
     {
       label: t('stackInstallStep2Label'),
-      command: 'brew install symvault symaira symbrowse symcockpit symeraseme symfritz',
+      command: 'brew install symvault symaira symcockpit symeraseme symfritz',
+    },
+    {
+      label: t('stackInstallStep3Label'),
+      command: 'brew install --cask symaira-app',
     },
   ];
 
@@ -62,17 +66,17 @@ export const Stack: React.FC = () => {
     {
       title: t('stackWorkflow1Title'),
       desc: t('stackWorkflow1Desc'),
-      command: 'symbrowse read https://docs.example.com/api --max-tokens 8000 | symaira import --stdin',
+      command: 'symaira clip https://docs.example.com/api',
     },
     {
       title: t('stackWorkflow2Title'),
       desc: t('stackWorkflow2Desc'),
-      command: 'symvault run -- symaira agents memory sync --source local',
+      command: 'symvault run --env SYMBRAIN_MEMORY_SYNC_TOKEN=work/memory.token -- symaira agents memory sync --remote https://memory.example.com',
     },
     {
       title: t('stackWorkflow3Title'),
       desc: t('stackWorkflow3Desc'),
-      command: 'symaira search "deployment guide" --format json --top 5',
+      command: 'symaira search "deployment guide" --json',
     },
   ];
 

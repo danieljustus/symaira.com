@@ -179,6 +179,7 @@ export interface TranslationMap {
   stackInstallTitle: string;
   stackInstallStep1Label: string;
   stackInstallStep2Label: string;
+  stackInstallStep3Label: string;
   stackInstallNote: string;
   stackConfigTitle: string;
   stackConfigDesc: string;
@@ -376,14 +377,15 @@ const translations: Record<Language, TranslationMap> = {
     stackInstallTitle: 'Install the Stack',
     stackInstallStep1Label: 'Add the Homebrew tap',
     stackInstallStep2Label: 'Install CLI tools + MCP servers',
+    stackInstallStep3Label: 'Install the Symaira app',
     stackInstallNote: 'Every tool ships via Homebrew as a formula; the Symaira app as a cask.',
     stackConfigTitle: 'MCP Configuration',
     stackConfigDesc: 'Drop this into your agent\'s MCP config directory. Each tool runs as a local stdio server — no network, no cloud.',
     stackWorkflowTitle: 'Example Workflows',
     stackWorkflow1Title: 'Web Research Pipeline',
-    stackWorkflow1Desc: 'Read a web page with Browse, convert it to clean Markdown, and import it into your Desktop vault.',
+    stackWorkflow1Desc: 'Fetch a web page with Browse and save it as clean Markdown in your local document vault.',
     stackWorkflow2Title: 'Secure Agent Context',
-    stackWorkflow2Desc: 'Use Vault to securely inject secrets into a Symaira agent memory sync session.',
+    stackWorkflow2Desc: 'Use Vault to inject the token for a remote Symaira agent memory sync session.',
     stackWorkflow3Title: 'Knowledge Retrieval',
     stackWorkflow3Desc: 'Search your indexed vault documents and hand structured results straight to an agent.',
     stackBackToTools: 'Back to Tools',
@@ -573,14 +575,15 @@ const translations: Record<Language, TranslationMap> = {
     stackInstallTitle: 'Stack installieren',
     stackInstallStep1Label: 'Homebrew-Tap hinzufügen',
     stackInstallStep2Label: 'CLI-Tools + MCP-Server installieren',
+    stackInstallStep3Label: 'Symaira-App installieren',
     stackInstallNote: 'Alle Tools kommen über Homebrew als Formula; die Symaira-App als Cask.',
     stackConfigTitle: 'MCP-Konfiguration',
     stackConfigDesc: 'Leg diese Datei in das MCP-Konfigurationsverzeichnis deines Agenten. Jedes Tool läuft als lokaler stdio-Server — kein Netzwerk, keine Cloud.',
     stackWorkflowTitle: 'Workflow-Beispiele',
     stackWorkflow1Title: 'Web-Recherche-Pipeline',
-    stackWorkflow1Desc: 'Eine Webseite mit Browse lesen, in sauberes Markdown umwandeln und in den Desktop-Vault importieren.',
+    stackWorkflow1Desc: 'Eine Webseite mit Browse abrufen und als sauberes Markdown im lokalen Dokumenten-Vault speichern.',
     stackWorkflow2Title: 'Sicherer Agent-Kontext',
-    stackWorkflow2Desc: 'Vault nutzen, um Secrets sicher in eine Symaira-Agenten-Memory-Sync-Sitzung zu injizieren.',
+    stackWorkflow2Desc: 'Vault nutzen, um den Token für eine entfernte Symaira-Agenten-Memory-Sync-Sitzung zu injizieren.',
     stackWorkflow3Title: 'Wissensabruf',
     stackWorkflow3Desc: 'Indexierte Vault-Dokumente durchsuchen und strukturierte Ergebnisse direkt an einen Agenten geben.',
     stackBackToTools: 'Zurück zu Tools',

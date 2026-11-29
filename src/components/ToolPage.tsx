@@ -264,7 +264,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                     </div>
                     <div className="demo-title">
                       <Brain size={12} />
-                      symaira agents profile: claude-code
+                      symaira agents profile
                     </div>
                   </div>
                   <div className="memory-flow">
@@ -392,7 +392,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                     </div>
                     <div className="demo-title">
                       <Layout size={12} />
-                      symaira workspace
+                      symaira doctor
                     </div>
                   </div>
                   <div className="terminal-split-view" style={{ gridTemplateColumns: '1fr' }}>
