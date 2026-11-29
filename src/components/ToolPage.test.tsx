@@ -164,23 +164,13 @@ describe('ToolPage', () => {
     expect(document.querySelector('.fetch-input-line')).toBeTruthy();
   });
 
-  it('renders the brain demo section for symbrain', () => {
+  it('renders the unified Symaira demo for symaira', () => {
     render(
       <LanguageProvider>
-        <ToolPage toolId="brain" />
+        <ToolPage toolId="symaira" />
       </LanguageProvider>,
     );
 
-    expect(screen.getByText(/symbrain profile/i)).toBeTruthy();
-  });
-
-  it('renders the desktop demo section for symdesk', () => {
-    render(
-      <LanguageProvider>
-        <ToolPage toolId="desktop" />
-      </LanguageProvider>,
-    );
-
-    expect(screen.getByText(/symdesk web dashboard/i)).toBeTruthy();
+    expect(screen.getByText(/symaira agents profile/i)).toBeTruthy();
   });
 });

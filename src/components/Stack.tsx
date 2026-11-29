@@ -1,20 +1,16 @@
 import React, { useState } from 'react';
-import { Terminal, ArrowRight, Copy, Check, Shield, Brain, Globe, Eye, Cpu, Router, Layout } from 'lucide-react';
+import { Terminal, ArrowRight, Copy, Check, Shield, Globe, Eye, Cpu, Router, Layout } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 const mcpConfigJson = `{
   "mcpServers": {
-    "symbrain": {
-      "command": "symbrain",
-      "args": ["mcp", "serve"]
+    "symaira": {
+      "command": "symaira",
+      "args": ["agents", "mcp"]
     },
     "symvault": {
       "command": "symvault",
       "args": ["mcp", "serve"]
-    },
-    "symdesk": {
-      "command": "symdesk",
-      "args": ["mcp"]
     },
     "symbrowse": {
       "command": "symbrowse",
@@ -46,7 +42,7 @@ export const Stack: React.FC = () => {
     },
     {
       label: t('stackInstallStep2Label'),
-      command: 'brew install symvault symbrain symdesk symbrowse symcockpit symeraseme symfritz',
+      command: 'brew install symvault symaira symbrowse symcockpit symeraseme symfritz',
     },
   ];
 
@@ -66,17 +62,17 @@ export const Stack: React.FC = () => {
     {
       title: t('stackWorkflow1Title'),
       desc: t('stackWorkflow1Desc'),
-      command: 'symbrowse read https://docs.example.com/api --max-tokens 8000 | symdesk import --stdin',
+      command: 'symbrowse read https://docs.example.com/api --max-tokens 8000 | symaira import --stdin',
     },
     {
       title: t('stackWorkflow2Title'),
       desc: t('stackWorkflow2Desc'),
-      command: 'symvault run -- symbrain memory sync --source local',
+      command: 'symvault run -- symaira agents memory sync --source local',
     },
     {
       title: t('stackWorkflow3Title'),
       desc: t('stackWorkflow3Desc'),
-      command: 'symdesk search "deployment guide" --format json --top 5',
+      command: 'symaira search "deployment guide" --format json --top 5',
     },
   ];
 
@@ -88,15 +84,9 @@ export const Stack: React.FC = () => {
       tone: 'gold',
     },
     {
-      icon: <Brain size={18} />,
-      title: 'Symaira Brain',
-      status: 'gateway',
-      tone: 'violet',
-    },
-    {
       icon: <Layout size={18} />,
-      title: 'Symaira Desktop',
-      status: 'available',
+      title: 'Symaira',
+      status: 'gateway',
       tone: 'amber',
     },
     {

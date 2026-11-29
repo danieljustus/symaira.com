@@ -52,9 +52,14 @@ describe('App routing and document titles', () => {
       'The Symaira AI Stack — MCP Servers & Local-First Agent Tools | Symaira',
     );
 
+    setHash('#/symaira');
+    expect(document.title).toBe(
+      'Symaira — Local-First Workspace and Agent Context (Memory, Skills, MCP)',
+    );
+
     setHash('#/brain');
     expect(document.title).toBe(
-      'Symaira Brain — Portable Agent Context Layer (Memory, Skills, Credentials)',
+      'Symaira — Local-First Workspace and Agent Context (Memory, Skills, MCP)',
     );
 
     setHash('#/cockpit');

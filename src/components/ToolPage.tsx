@@ -254,7 +254,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                     <span />
                   </div>
                 </div>
-              ) : product.demoType === 'brain' ? (
+              ) : product.demoType === 'symaira' ? (
                 <div className="product-demo product-demo-memory" aria-hidden="true">
                   <div className="demo-header">
                     <div className="demo-dots">
@@ -264,7 +264,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                     </div>
                     <div className="demo-title">
                       <Brain size={12} />
-                      symbrain profile: claude-code
+                      symaira agents profile: claude-code
                     </div>
                   </div>
                   <div className="memory-flow">
@@ -282,6 +282,11 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                       <span className="memory-tag tag-guard">VAULT</span>
                       <span className="memory-text">{t('brainDemoVault')}</span>
                       <span className="memory-status status-pending">{t('brainDemoStatusDenied')}</span>
+                    </div>
+                    <div className="memory-row-item">
+                      <span className="memory-tag tag-sync">WORKSPACE</span>
+                      <span className="memory-text">{t('symairaDemoWorkspace')}</span>
+                      <span className="memory-status status-success">{t('symairaDemoDocs')}</span>
                     </div>
                   </div>
                 </div>
@@ -387,7 +392,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                     </div>
                     <div className="demo-title">
                       <Layout size={12} />
-                      symdesk web dashboard
+                      symaira workspace
                     </div>
                   </div>
                   <div className="terminal-split-view" style={{ gridTemplateColumns: '1fr' }}>
@@ -403,7 +408,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                             <strong style={{ color: 'var(--gold-primary)' }}>symvault:</strong> Connected (TouchID)
                           </div>
                           <div style={{ padding: '6px', background: 'rgba(255, 255, 255, 0.02)', borderRadius: '4px', border: '1px solid rgba(255, 255, 255, 0.04)' }}>
-                            <strong style={{ color: '#B39DDB' }}>symbrain:</strong> 128 context links
+                            <strong style={{ color: '#B39DDB' }}>symaira agents:</strong> 128 context links
                           </div>
                           <div style={{ padding: '6px', background: 'rgba(255, 255, 255, 0.02)', borderRadius: '4px', border: '1px solid rgba(255, 255, 255, 0.04)' }}>
                             <strong style={{ color: '#FFAB91' }}>seek:</strong> 420 documents indexed
