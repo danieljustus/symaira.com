@@ -300,7 +300,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
                     </div>
                     <div className="demo-title">
                       <Globe size={12} />
-                      symbrowse
+                      {t('browseDemoTitle')}
                     </div>
                   </div>
                   <div className="fetch-flow">

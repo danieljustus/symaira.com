@@ -154,7 +154,7 @@ describe('ToolPage', () => {
     expect(screen.getByText(/hardware sensors ready/i)).toBeTruthy();
   });
 
-  it('renders the browse demo section for symbrowse', () => {
+  it('renders the built-in Browse demo without a symbrowse command', () => {
     render(
       <LanguageProvider>
         <ToolPage toolId="browse" />
@@ -162,6 +162,8 @@ describe('ToolPage', () => {
     );
 
     expect(document.querySelector('.fetch-input-line')).toBeTruthy();
+    expect(screen.getByText(/built in · https:\/\/example\.com/i)).toBeTruthy();
+    expect(document.body.textContent).not.toContain('symbrowse');
   });
 
   it('renders the unified Symaira demo for symaira', () => {

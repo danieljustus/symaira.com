@@ -11,6 +11,8 @@ import {
 
 export interface Product {
   cmd: string;
+  /** Sidebar label; for built-in capabilities this is not a command. */
+  cardLabel?: string;
   badge: string;
   status: string;
   title: string;
@@ -73,7 +75,8 @@ export const getProducts = (t: (key: keyof TranslationMap) => string): Product[]
     category: 'context',
   },
   {
-    cmd: 'symbrowse',
+    cmd: 'browse',
+    cardLabel: t('browseCardLabel'),
     badge: t('browseBadge'),
     status: t('browseStatus'),
     title: t('browseTitle'),

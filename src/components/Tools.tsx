@@ -120,7 +120,7 @@ export const Tools: React.FC = () => {
                   {product.icon}
                 </div>
                 <div className="sidebar-item-info">
-                  <span className="sidebar-item-title">{product.cmd}</span>
+                  <span className="sidebar-item-title">{product.cardLabel ?? product.cmd}</span>
                   <span className="sidebar-item-category">{product.badge}</span>
                 </div>
               </button>
@@ -305,7 +305,7 @@ export const Tools: React.FC = () => {
                     </div>
                     <div className="demo-title">
                       <Globe size={12} />
-                      symbrowse
+                      {t('browseDemoTitle')}
                     </div>
                   </div>
                   <div className="fetch-flow">
