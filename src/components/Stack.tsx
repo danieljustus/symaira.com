@@ -12,10 +12,6 @@ const mcpConfigJson = `{
       "command": "symvault",
       "args": ["mcp", "serve"]
     },
-    "symbrowse": {
-      "command": "symbrowse",
-      "args": ["mcp", "serve"]
-    },
     "symcockpit": {
       "command": "symcockpit",
       "args": ["mcp", "serve"]

@@ -4,7 +4,7 @@
 
 ## Current source and distribution state
 
-Symaira Desktop and Symaira Brain are now one product, Symaira: the `symaira` CLI covers the Markdown workspace and `symaira agents` covers memory, skills and profile-scoped MCP access. Browse, Operate and Scope are optional modules; Browse is built into Symaira and the former `symaira-browse` repository is archived. Symaira Cockpit remains the hardware/system-tuning product, with its Operate and Scope source routes retired. `symdesk` and `symbrain` stay hidden CLI aliases of the unified binary; their standalone formulas and casks are legacy install paths.
+Symaira is one product: the `symaira` CLI covers the Markdown workspace and `symaira agents` covers memory, skills and profile-scoped MCP access. Browse, Operate and Scope are optional modules; Browse is built into Symaira and the former `symaira-browse` repository is archived. Symaira Cockpit remains the hardware/system-tuning product, with its Operate and Scope source routes retired. `symdesk` and `symbrain` stay hidden CLI aliases of the unified binary; their standalone formulas and casks are legacy install paths.
 
 Install current released products on macOS/Linux via Homebrew: `brew tap danieljustus/tap`, then `brew install symvault symaira symcockpit symeraseme symfritz` and `brew install --cask symaira-app`. Browse ships inside Symaira; the standalone `symbrowse` formula is deprecated, and the `symbrain`/`symdesk` install names are legacy aliases.
 
