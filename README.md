@@ -4,6 +4,7 @@
 
 [![CI - Lint & Build](https://github.com/danieljustus/symaira.com/actions/workflows/ci.yml/badge.svg)](https://github.com/danieljustus/symaira.com/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/danieljustus/symaira.com)](https://github.com/danieljustus/symaira.com/releases/latest)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/danieljustus/symaira.com/badge)](https://scorecard.dev/viewer/?uri=github.com/danieljustus/symaira.com)
 
 ![symaira.com social preview](docs/assets/social-preview.png)
 
