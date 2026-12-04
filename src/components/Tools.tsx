@@ -120,7 +120,7 @@ export const Tools: React.FC = () => {
                   {product.icon}
                 </div>
                 <div className="sidebar-item-info">
-                  <span className="sidebar-item-title">{product.cmd}</span>
+                  <span className="sidebar-item-title">{product.cardLabel ?? product.cmd}</span>
                   <span className="sidebar-item-category">{product.badge}</span>
                 </div>
               </button>
@@ -259,7 +259,7 @@ export const Tools: React.FC = () => {
                     <span />
                   </div>
                 </div>
-              ) : activeProduct.demoType === 'brain' ? (
+              ) : activeProduct.demoType === 'symaira' ? (
                 <div className="product-demo product-demo-memory" aria-hidden="true">
                   <div className="demo-header">
                     <div className="demo-dots">
@@ -269,7 +269,7 @@ export const Tools: React.FC = () => {
                     </div>
                     <div className="demo-title">
                       <Brain size={12} />
-                      symbrain profile: claude-code
+                      symaira agents profile
                     </div>
                   </div>
                   <div className="memory-flow">
@@ -288,6 +288,11 @@ export const Tools: React.FC = () => {
                       <span className="memory-text">{t('brainDemoVault')}</span>
                       <span className="memory-status status-pending">{t('brainDemoStatusDenied')}</span>
                     </div>
+                    <div className="memory-row-item">
+                      <span className="memory-tag tag-sync">WORKSPACE</span>
+                      <span className="memory-text">{t('symairaDemoWorkspace')}</span>
+                      <span className="memory-status status-success">{t('symairaDemoDocs')}</span>
+                    </div>
                   </div>
                 </div>
               ) : activeProduct.demoType === 'browse' ? (
@@ -300,7 +305,7 @@ export const Tools: React.FC = () => {
                     </div>
                     <div className="demo-title">
                       <Globe size={12} />
-                      symbrowse
+                      {t('browseDemoTitle')}
                     </div>
                   </div>
                   <div className="fetch-flow">
@@ -392,7 +397,7 @@ export const Tools: React.FC = () => {
                     </div>
                     <div className="demo-title">
                       <Layout size={12} />
-                      symdesk web dashboard
+                      symaira doctor
                     </div>
                   </div>
                   <div className="terminal-split-view" style={{ gridTemplateColumns: '1fr' }}>
@@ -408,7 +413,7 @@ export const Tools: React.FC = () => {
                             <strong style={{ color: 'var(--gold-primary)' }}>symvault:</strong> Connected (TouchID)
                           </div>
                           <div style={{ padding: '6px', background: 'rgba(255, 255, 255, 0.02)', borderRadius: '4px', border: '1px solid rgba(255, 255, 255, 0.04)' }}>
-                            <strong style={{ color: '#B39DDB' }}>symbrain:</strong> 128 context links
+                            <strong style={{ color: '#B39DDB' }}>symaira agents:</strong> 128 context links
                           </div>
                           <div style={{ padding: '6px', background: 'rgba(255, 255, 255, 0.02)', borderRadius: '4px', border: '1px solid rgba(255, 255, 255, 0.04)' }}>
                             <strong style={{ color: '#FFAB91' }}>seek:</strong> 420 documents indexed

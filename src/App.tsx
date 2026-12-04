@@ -21,8 +21,9 @@ const ROUTE_TITLES: Record<string, string> = {
   '#/privacy': 'Privacy Policy | Symaira',
   '#/datenschutz': 'Datenschutzerklärung | Symaira',
   '#/vault': 'Symaira Vault — Agent-Safe Secrets Manager (CLI + MCP)',
-  '#/brain': 'Symaira Brain — Portable Agent Context Layer (Memory, Skills, Credentials)',
-  '#/desktop': 'Symaira Desktop — Local-First Markdown Workspace',
+  '#/symaira': 'Symaira — Local-First Workspace and Agent Context (Memory, Skills, MCP)',
+  '#/brain': 'Symaira — Local-First Workspace and Agent Context (Memory, Skills, MCP)',
+  '#/desktop': 'Symaira — Local-First Workspace and Agent Context (Memory, Skills, MCP)',
   '#/browse': 'Symaira Browse — Agent Browser with Human Handoff',
   '#/eraseme': 'Symaira EraseMe — Data Broker Removal Automation',
   '#/cockpit': 'Symaira Cockpit — Mac Thermals, Ports & GUI Automation (CLI + MCP)',
@@ -52,9 +53,12 @@ function App() {
   const isLegalPage = hash === '#/impressum' || hash === '#/privacy' || hash === '#/datenschutz';
   const isStackPage = hash === '#/stack';
   
-  const validTools = ['vault', 'brain', 'desktop', 'browse', 'eraseme', 'cockpit', 'fritz'];
+  const validTools = ['vault', 'symaira', 'browse', 'eraseme', 'cockpit', 'fritz'];
+  // Old Brain/Desktop links keep working and land on the unified product page.
+  const legacyToolRoutes: Record<string, string> = { brain: 'symaira', desktop: 'symaira' };
   const toolHashMatch = hash.match(/^#\/([a-z-]+)$/);
-  const toolName = toolHashMatch ? toolHashMatch[1] : null;
+  const matchedTool = toolHashMatch ? toolHashMatch[1] : null;
+  const toolName = matchedTool ? (legacyToolRoutes[matchedTool] ?? matchedTool) : null;
   const isDynamicToolPage = toolName && validTools.includes(toolName);
 
   const legalView = hash === '#/impressum' ? 'impressum' : 'privacy';

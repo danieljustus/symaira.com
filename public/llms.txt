@@ -4,9 +4,9 @@
 
 ## Current source and distribution state
 
-Browse, Operate and Scope completed their source/consumer cutover to optional Symaira Brain modules on 2026-09-13. The former `symaira-browse` repository is archived. Symaira Cockpit is the hardware/system-tuning product; its Operate and Scope source routes are retired. No signed Brain-module release or package-manager migration has been published yet.
+Symaira is one product: the `symaira` CLI covers the Markdown workspace and `symaira agents` covers memory, skills and profile-scoped MCP access. Browse, Operate and Scope are optional modules; Browse is built into Symaira and the former `symaira-browse` repository is archived. Symaira Cockpit remains the hardware/system-tuning product, with its Operate and Scope source routes retired. `symdesk` and `symbrain` stay hidden CLI aliases of the unified binary; their standalone formulas and casks are legacy install paths.
 
-Install current released products on macOS/Linux via Homebrew: `brew tap danieljustus/tap`, then `brew install symvault symbrain symdesk symcockpit symeraseme symfritz` and `brew install --cask symdesk-app`. The historical `symbrowse` formula is deprecated; use the Brain-managed source build for the cutover path.
+Install current released products on macOS/Linux via Homebrew: `brew tap danieljustus/tap`, then `brew install symvault symaira symcockpit symeraseme symfritz` and `brew install --cask symaira-app`. Browse ships inside Symaira; the standalone `symbrowse` formula is deprecated, and the `symbrain`/`symdesk` install names are legacy aliases.
 
 ## Security & Privacy Tools
 
@@ -15,9 +15,8 @@ Install current released products on macOS/Linux via Homebrew: `brew tap danielj
 
 ## Context & Knowledge Tools
 
-- [Symaira Brain (symbrain)](https://github.com/danieljustus/symaira-brain): Portable agent context/control layer. One MCP gateway exposes memory/entities, skills and scoped credential access, with profile-specific policy. Its optional Browse, Operate and Scope modules are independently selectable and managed from Brain sources.
-- [Browse module](https://github.com/danieljustus/symaira-brain/tree/main/browse): Brain-owned browser worker with Chrome CDP and static fetching, reusable flows, stable element references and human handoff for 2FA/CAPTCHA/approvals. It remains a direct CLI/MCP/daemon worker and does not require Brain memory at runtime.
-- [Symaira Desktop (symdesk)](https://github.com/danieljustus/symaira-desktop): Local-first Markdown workspace with hybrid retrieval, OCR/document ingestion, PDF output, meeting capture, contact references and a signed project journal. It can compose Brain-managed tools at runtime and degrades gracefully when they are absent.
+- [Symaira (symaira)](https://github.com/danieljustus/symaira): One local-first product for documents and agents. The `symaira` CLI provides a plain-Markdown workspace with hybrid retrieval, OCR/document ingestion, PDF output, meeting capture, contact references and a signed project journal; `symaira agents` provides portable agent context: memory/entities, skills and scoped credential access through one MCP gateway with profile-specific policy. Browse, Operate and Scope are optional modules in the same source tree.
+- [Browse module](https://github.com/danieljustus/symaira/tree/main/brain/browse): Symaira's browser worker with Chrome CDP and static fetching, reusable flows, stable element references and human handoff for 2FA/CAPTCHA/approvals. It remains a direct CLI/MCP/daemon worker and does not require Brain memory at runtime.
 
 ## System tools (macOS focus)
 

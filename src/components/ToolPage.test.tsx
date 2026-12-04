@@ -154,7 +154,7 @@ describe('ToolPage', () => {
     expect(screen.getByText(/hardware sensors ready/i)).toBeTruthy();
   });
 
-  it('renders the browse demo section for symbrowse', () => {
+  it('renders the built-in Browse demo without a symbrowse command', () => {
     render(
       <LanguageProvider>
         <ToolPage toolId="browse" />
@@ -162,25 +162,17 @@ describe('ToolPage', () => {
     );
 
     expect(document.querySelector('.fetch-input-line')).toBeTruthy();
+    expect(screen.getByText(/built in · https:\/\/example\.com/i)).toBeTruthy();
+    expect(document.body.textContent).not.toContain('symbrowse');
   });
 
-  it('renders the brain demo section for symbrain', () => {
+  it('renders the unified Symaira demo for symaira', () => {
     render(
       <LanguageProvider>
-        <ToolPage toolId="brain" />
+        <ToolPage toolId="symaira" />
       </LanguageProvider>,
     );
 
-    expect(screen.getByText(/symbrain profile/i)).toBeTruthy();
-  });
-
-  it('renders the desktop demo section for symdesk', () => {
-    render(
-      <LanguageProvider>
-        <ToolPage toolId="desktop" />
-      </LanguageProvider>,
-    );
-
-    expect(screen.getByText(/symdesk web dashboard/i)).toBeTruthy();
+    expect(screen.getByText(/symaira agents profile/i)).toBeTruthy();
   });
 });

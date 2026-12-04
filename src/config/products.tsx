@@ -2,7 +2,6 @@ import type { ReactNode } from 'react';
 import type { TranslationMap } from '../context/LanguageContext';
 import {
   Shield,
-  Brain,
   Globe,
   Eye,
   Cpu,
@@ -12,6 +11,8 @@ import {
 
 export interface Product {
   cmd: string;
+  /** Sidebar label; for built-in capabilities this is not a command. */
+  cardLabel?: string;
   badge: string;
   status: string;
   title: string;
@@ -29,7 +30,7 @@ export interface Product {
 
 export const getRouteForCmd = (cmd: string): string => {
   if (cmd === 'symeraseme') return 'eraseme';
-  if (cmd === 'symdesk') return 'desktop';
+  if (cmd === 'symaira') return 'symaira';
   return cmd.replace(/^sym/, '');
 };
 
@@ -51,30 +52,7 @@ export const getProducts = (t: (key: keyof TranslationMap) => string): Product[]
     category: 'security',
   },
   {
-    cmd: 'symbrain',
-    badge: t('brainBadge'),
-    status: t('brainStatus'),
-    title: t('brainTitle'),
-    desc: t('brainDesc'),
-    bestFor: t('brainBestFor'),
-    automates: t('brainAutomates'),
-    features: [
-      t('brainFeature1'),
-      t('brainFeature2'),
-      t('brainFeature3'),
-      t('brainFeature4'),
-      t('brainFeature5'),
-      t('brainFeature6'),
-    ],
-    href: 'https://github.com/danieljustus/symaira-brain',
-    button: t('brainBtn'),
-    icon: <Brain size={24} />,
-    tone: 'violet',
-    demoType: 'brain',
-    category: 'context',
-  },
-  {
-    cmd: 'symdesk',
+    cmd: 'symaira',
     badge: t('desktopBadge'),
     status: t('desktopStatus'),
     title: t('desktopTitle'),
@@ -89,15 +67,16 @@ export const getProducts = (t: (key: keyof TranslationMap) => string): Product[]
       t('desktopFeature5'),
       t('desktopFeature6'),
     ],
-    href: 'https://github.com/danieljustus/symaira-desktop',
+    href: 'https://github.com/danieljustus/symaira',
     button: t('desktopBtn'),
     icon: <Layout size={24} />,
     tone: 'amber',
-    demoType: 'desktop',
+    demoType: 'symaira',
     category: 'context',
   },
   {
-    cmd: 'symbrowse',
+    cmd: 'browse',
+    cardLabel: t('browseCardLabel'),
     badge: t('browseBadge'),
     status: t('browseStatus'),
     title: t('browseTitle'),
@@ -111,7 +90,7 @@ export const getProducts = (t: (key: keyof TranslationMap) => string): Product[]
       t('browseFeature4'),
       t('browseFeature5'),
     ],
-    href: 'https://github.com/danieljustus/symaira-brain/tree/main/browse',
+    href: 'https://github.com/danieljustus/symaira/tree/main/brain/browse',
     button: t('browseBtn'),
     icon: <Globe size={24} />,
     tone: 'sky',
