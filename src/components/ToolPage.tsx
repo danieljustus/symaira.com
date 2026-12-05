@@ -195,7 +195,7 @@ export const ToolPage: React.FC<ToolPageProps> = ({ toolId }) => {
           </div>
 
           {/* Demo Panel */}
-          <div className="tools-console-workspace" style={{ border: '1px solid var(--border-glass)', padding: '0', background: 'transparent' }}>
+          <div className="tools-console-workspace" style={{ border: '1px solid var(--border-glass)', padding: '0' }}>
             <div style={{ padding: '24px' }}>
               {product.demoType === 'vault' ? (
                 <div className="product-demo product-demo-terminal">
