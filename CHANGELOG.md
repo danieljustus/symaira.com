@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- Desktop and Brain are presented as one product, "Symaira": a single `#/symaira` page and product card, `brew install symvault symaira symcockpit symeraseme symfritz` plus the `symaira-app` cask, and one `symaira agents` MCP entry; `#/brain` and `#/desktop` keep working and land on the new page. The public tool count is six (Vault, Symaira, Browse, EraseMe, Cockpit, Fritz)
 - Brand refresh to the approved Liquid Topography system from `symaira-appkit`: canvas `#1C1C1B` / surface `#141413` / champagne `#E0D2BA` tokens, Google Sans Flex (original font served locally, no CDN) replacing Roboto Flex, AppKit line icons replacing the Lucide icon package, current topography shader (no per-level band tint, random start terrain)
 - Surfaces are opaque with 1px lines: removed glows, gradients on text/surfaces, drop shadows, ambient blobs, hero aura/rings/shockwave, logo watermarks and per-product accent hues (champagne is the only accent); primary action is ink-filled, selection uses the `selected` role, and a 2px `:focus-visible` ring is global
 - `og:image`/`twitter:image` now point at `https://symaira.com/og-image.png` (1200x630) with alt text; `theme-color` is `#1C1C1B`; `public/vault/index.html` redirect stub uses the same canvas/ink/champagne
