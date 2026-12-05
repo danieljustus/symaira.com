@@ -16,9 +16,11 @@ There are no paid or cloud-hosted editions — each tool ships exactly once.
 ## Current Public Story
 
 The site presents product and module pages for Credential Vault (`symvault`),
-Brain, Desktop, Browse, EraseMe, Cockpit and Fritz (see `src/config/products.tsx` and the route table
-in `src/App.tsx`). Browse is an optional Brain module, not an additional
-independent product repository.
+Symaira (Desktop and Brain on one product page), Browse, EraseMe, Cockpit and
+Fritz (see `src/config/products.tsx` and the route table in `src/App.tsx`);
+the old `#/brain` and `#/desktop` links keep working and land on `#/symaira`.
+Browse is an optional Brain module, not an additional independent product
+repository.
 
 The absorbed tools no longer have their own pages or routes: Memory, Skills and
 Guard live inside Brain; Seek, Print, Ingest, Meet, Relate and Room inside
@@ -45,7 +47,7 @@ npm run build
 - React
 - TypeScript
 - Vite
-- lucide-react
+- Liquid Topography design source vendored from `symaira-appkit` (tokens, WebGL2 topography, Google Sans Flex font, line icons); see [`src/liquid-topography/README.md`](src/liquid-topography/README.md)
 
 ## Ecosystem Rule
 
