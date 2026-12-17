@@ -15,8 +15,8 @@ Install current released products on macOS/Linux via Homebrew: `brew tap danielj
 
 ## Context & Knowledge Tools
 
-- [Symaira (symaira)](https://github.com/danieljustus/symaira): One local-first product for documents and agents. The `symaira` CLI provides a plain-Markdown workspace with hybrid retrieval, OCR/document ingestion, PDF output, meeting capture, contact references and a signed project journal; `symaira agents` provides portable agent context: memory/entities, skills and scoped credential access through one MCP gateway with profile-specific policy. Browse, Operate and Scope are optional modules in the same source tree.
-- [Browse module](https://github.com/danieljustus/symaira/tree/main/brain/browse): Symaira's browser worker with Chrome CDP and static fetching, reusable flows, stable element references and human handoff for 2FA/CAPTCHA/approvals. It remains a direct CLI/MCP/daemon worker and does not require Brain memory at runtime.
+- [Symaira (symaira)](https://github.com/danieljustus/symaira-legacy): One local-first product for documents and agents. The `symaira` CLI provides a plain-Markdown workspace with hybrid retrieval, OCR/document ingestion, PDF output, meeting capture, contact references and a signed project journal; `symaira agents` provides portable agent context: memory/entities, skills and scoped credential access through one MCP gateway with profile-specific policy. Browse, Operate and Scope are optional modules in the same source tree.
+- [Browse module](https://github.com/danieljustus/symaira-legacy/tree/main/brain/browse): Symaira's browser worker with Chrome CDP and static fetching, reusable flows, stable element references and human handoff for 2FA/CAPTCHA/approvals. It remains a direct CLI/MCP/daemon worker and does not require Brain memory at runtime.
 
 ## System tools (macOS focus)
 
